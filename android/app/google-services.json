@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "557653423842",
+    "project_id": "myapp-06ax",
+    "storage_bucket": "myapp-06ax.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:557653423842:android:07171e04c139a57b3bd0bb",
+        "android_client_info": {
+          "package_name": "com.example.testing_lottie"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA8BB5KNbSyQq-I1MhRKj8_5SRUV14CvU8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
